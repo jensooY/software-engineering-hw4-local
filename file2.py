@@ -14,7 +14,7 @@
 
 namespace FluidSimulation {
 	namespace Eulerian3d {
-		// 欧拉法流体渲染器类
+		// 
 		// 负责将三维MAC网格中的流体数据可视化
 		class Renderer {
 		public:

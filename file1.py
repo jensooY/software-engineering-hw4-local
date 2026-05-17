@@ -1,6 +1,6 @@
 /**
  * MACGrid3d.h: 3D MAC网格头文件
- * 定义基于MAC（Marker-And-Cell）格式的3D网格数据结构
+ *  
  */
 
 #pragma once

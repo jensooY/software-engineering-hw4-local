@@ -1,7 +1,6 @@
 /**
  * Solver.h: 3D欧拉流体求解器头文件
- * 定义流体仿真求解器类
- */
+ *  */
 
 #pragma once
 #ifndef __EULERIAN_3D_SOLVER_H__
